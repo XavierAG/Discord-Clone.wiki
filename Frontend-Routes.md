@@ -1,4 +1,8 @@
-* https://biscord.onrender.com/
-* 
-* 
-* 
+* "https://biscord.onrender.com/"
+* "https://biscord.onrender.com/login"
+* "https://biscord.onrender.com/register"
+* "https://biscord.onrender.com/app"
+* "https://biscord.onrender.com/app/:server_id"
+* "https://biscord.onrender.com/servers/:server_id/update"
+* "https://biscord.onrender.com/app/:server_id/:channel_id"
+* "https://biscord.onrender.com/servers"
