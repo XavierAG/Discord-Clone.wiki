@@ -16,5 +16,3 @@
 # Friends
 - Users should be able to view all other users they are friends with.
 - Users should be able to request new friendships.
-# Search
-- Users should be able to search the name of a server.
